@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Flipmart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html">Flipmart</a>
+      <span class="tagline">Shop Smart!</span>
+    </div>
+
+    <form class="search-bar" action="index.html#products">
+      <input type="text" placeholder="Search for products, brands and more...">
+      <button type="submit">Search</button>
+    </form>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#deals">Deals</a>
+      <a href="cart.html" class="cart-link">Cart (2)</a>
+    </nav>
+  </header>
+
+  <!-- Cart Content -->
+  <main class="container">
+    <h2 class="section-title">Your Shopping Cart</h2>
+
+    <div class="cart-box">
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>🎧 Wireless Headphones</td>
+            <td>$29.99</td>
+            <td>1</td>
+            <td>$29.99</td>
+          </tr>
+          <tr>
+            <td>☕ Ceramic Coffee Mug</td>
+            <td>$7.50</td>
+            <td>1</td>
+            <td>$7.50</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cart-summary">
+        <p><strong>Total: $37.49</strong></p>
+        <p class="free-delivery">You qualify for FREE delivery!</p>
+        <div class="cart-actions">
+          <a href="index.html" class="back-btn">Continue Shopping</a>
+          <a href="index.html" class="buy-btn">Place Order</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Flipmart. All rights reserved.</p>
+    <p>Made with HTML &amp; CSS only.</p>
+  </footer>
+
+</body>
+</html>
